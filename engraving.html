@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>別紙：文字彫確認事項 | 山本家 先祖墓 構想メモ</title>
+<style>
+  :root {
+    --ink: #2b2b2b;
+    --stone: #6e6e6e;
+    --accent: #8b0000;
+    --bg: #f5f3ef;
+    --card: #ffffff;
+    --line: #ddd6cc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "MS Mincho", serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.9;
+    padding: 2rem 1rem;
+  }
+  .container { max-width: 960px; margin: 0 auto; }
+
+  header {
+    text-align: center;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+  header h1 { font-size: 1.8rem; letter-spacing: 0.3em; }
+  header p { color: var(--stone); margin-top: 0.5rem; font-size: 0.9rem; }
+
+  .page-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+  }
+  .page-nav a {
+    display: inline-block;
+    padding: 0.35rem 1.2rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--stone);
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+  }
+  .page-nav a[aria-current="page"] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #f5f3ef;
+  }
+  .page-nav a:hover { border-color: var(--stone); }
+
+  .sheet {
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 2.2rem 3rem;
+    margin-bottom: 1.5rem;
+  }
+  .sheet-title {
+    text-align: center;
+    font-size: 1.25rem;
+    letter-spacing: 0.18em;
+    margin-bottom: 1.5rem;
+  }
+  .sheet p { margin: 0; }
+  .indent-1 { padding-left: 1.5em; }
+  .indent-2 { padding-left: 3em; }
+  .indent-3 { padding-left: 4.5em; }
+  .section-label { margin-top: 0.5rem; }
+  .kamon-img {
+    width: 220px;
+    margin: 0.5rem 0 0.5rem 3em;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    display: block;
+    background: #fff;
+  }
+
+  footer {
+    text-align: center;
+    color: var(--stone);
+    font-size: 0.8rem;
+    margin-top: 2rem;
+  }
+
+  @media (max-width: 720px) {
+    body { padding: 1rem 0.6rem; }
+    header h1 { font-size: 1.35rem; }
+    .sheet { padding: 1.4rem 1rem; }
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .container { max-width: none; }
+    .page-nav, footer { display: none; }
+    header { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    header p { display: none; }
+    .sheet { border: none; padding: 0; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>別紙</h1>
+    <p>山本家 先祖墓 &mdash; 更新日: 2026-12-22</p>
+  </header>
+
+  <nav class="page-nav">
+    <a href="index.html">構想メモ</a>
+    <a href="color.html">石の色選び</a>
+    <a href="engraving.html" aria-current="page">文字彫確認事項</a>
+  </nav>
+
+  <section class="sheet" aria-label="文字彫確認事項">
+    <h2 class="sheet-title">文字彫確認事項</h2>
+    <p class="section-label">【お墓】</p>
+    <p>１，棹石</p>
+    <p class="indent-1">１）表(正面)</p>
+    <p class="indent-2">① 山本家</p>
+    <p class="indent-2">※② 家紋</p>
+    <p class="indent-1">２）裏(裏面)</p>
+    <p class="indent-2">① 西暦〇〇〇〇年〇〇月</p>
+    <p class="indent-2">② 〇〇〇〇建之 〇〇〇〇建立 等々</p>
+    <p>２、水鉢</p>
+    <p class="indent-1">１）表</p>
+    <p class="indent-2">① 家紋</p>
+    <img class="kamon-img" src="images/kamon.jpg" alt="山本家 家紋">
+    <p class="indent-2"><s>※② カラクサ(ありごろし)</s></p>
+    <p>３，花立</p>
+    <p class="indent-1">１) 表</p>
+    <p class="indent-2">※① 家紋</p>
+    <p class="indent-2"><s>※② 〇〇家</s></p>
+    <p class="indent-2"><s>※③ 花デザイン 等々</s></p>
+    <p>４、霊標・霊柱</p>
+    <p class="indent-1">１) 表・横 (霊柱の場合表裏に彫刻)</p>
+    <p class="indent-2">①梵字　有</p>
+    <p class="indent-2">②標題　山本家霊標</p>
+    <p class="indent-2">③戒名</p>
+    <p class="indent-2">④俗名　山本　茂</p>
+    <p class="indent-2"><s>※⑤住所(出所)</s></p>
+    <p class="indent-2"><s>※⑥続柄(出所)(〇〇〇〇の長男 等々)</s></p>
+    <p class="indent-2">⑦令和〇〇年〇〇月〇〇日歿 令和〇〇年〇〇月〇〇日寂 等々</p>
+    <p class="indent-2">⑧行年〇〇才 享年〇〇才 行年〇〇歳 享年〇〇歳 等々</p>
+    <p class="indent-2"><s>※⑨出自・勲功等</s></p>
+  </section>
+
+  <footer>山本家 先祖墓 構想メモ &mdash; 別紙</footer>
+
+</div>
+</body>
+</html>
