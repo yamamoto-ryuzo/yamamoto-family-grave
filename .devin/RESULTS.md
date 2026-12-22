@@ -1,6 +1,6 @@
 # RESULTS — 修正課題の引き継ぎ
 
-最終更新: 2026-12-23 / 更新者: verify-completion(GitHub Pages公開反映の確認セッション)
+最終更新: 2026-12-23 / 更新者: verify-completion(停止前最終監査セッション)
 
 ## 未完了の課題
 ## 停止前 verify-completion 監査（2026-12-22 19:44 / 墓具セット関係の確認セッション）
@@ -372,5 +372,54 @@
 ### 停止判定
 
 未完了・未検証・途中停止の作業は確認できなかった。`.devin` 台帳関連も含めてコミット/pushし、公開反映を完了とする。
+
+
+## 停止前 verify-completion 監査（2026-12-23 08:28 / 停止前最終監査セッション）
+
+### ユーザー指示の列挙
+
+1. 「未確定（検討中の想定）で カロートサイズ、骨壺12個程度を想定と明示 朱書きにして」— 完了。初期実装後、後続指示で最終文言へ修正済み。
+2. 「石碑に家紋を入れるのはあまりないのか」— 完了。家紋は珍しくないが必須ではなく、水鉢・花立等へ入れる例も多い旨を回答済み。
+3. 「名前の上に入れるのはどう」— 完了。実例のある配置だが、避ける考え方もあるため石材店/寺院確認が安全と回答済み。
+4. 家紋配置画像への「これはどう」— 完了。小さめ中央家紋と家名のバランスが良い旨を回答済み。
+5. 「石碑の横幅は800～900㎜程度 カロートは1200㎜程度を想定」— 完了。`index.html` の想定表へ朱書きで反映済み。
+6. 「、骨壺12個程度を想定」は「、骨壺いくつくらい入るか確認」— 完了。最終文言へ修正済みで旧文言は残っていない。
+7. 最新検討画像への「画像をこれに差し替え」— 完了。`images/grave_latest_consideration_20261223.jpg` を追加し、参照・alt・キャプション・更新日を更新済み。
+8. 寸法図画像への「参考寸法図を以下に」— 完了。`images/grave_reference_dimensions_20261223.png` をレイアウト案セクションへ追加済み。
+9. 「参考寸法図（2026-12-23追加）」「間口4,000・奥行3,000・カロート1,200・墓石900（単位:mm）。施工には現地実測が必要。」を朱書き — 完了。title と寸法注記を `.shu` で赤表示化済み。
+10. 「プッシュして」「すべてプッシュして」— 完了。サイト本体・画像・README/ページ更新・`.devin` 台帳・events・`.gitignore` を `origin/main` へ push 済み。
+11. 「C:\墓地 のリポジトリは以下になっているか https://yamamoto-ryuzo.github.io/yamamoto-family-grave/」— 完了。remote `https://github.com/yamamoto-ryuzo/yamamoto-family-grave.git` と GitHub Pages URL の対応を確認済み。
+12. 「反映して」— 完了。GitHub Pages build が完了し、公開ページに 2026-12-23 版が反映されていることを確認済み。
+13. 会話中の複数回の verify-completion 実行指示 — 各回で実施済み。本監査が停止前の最終確認。
+14. 本ターンの「停止する前に verify-completion スキルの完了確認を実行してください」— 本監査で対応。本監査記録もコミット/push対象とする。
+
+### 引き継ぎ中の未完了課題
+
+- `C:\墓地\.devin\RESULTS.md`: 監査開始時の行頭未チェック項目は0件、raw 未チェック文字列も0件。
+- `C:\devin\.devin\RESULTS.md`: 以前の確認で未チェック項目0件。本セッションで新規作業は発生していない。
+- `.devin/events.jsonl`: active task 0件の compaction 済み bootstrap のみ。phantom ready task は残っていない。
+
+### 実装と検証の確認
+
+- 実ファイル確認: `index.html` に `石碑の横幅は800～900㎜程度を想定`、`カロートは1200㎜程度、骨壺いくつくらい入るか確認`、`.shu` 付き参考寸法図タイトル、`.shu` 付き寸法注記、`images/grave_latest_consideration_20261223.jpg`、`images/grave_reference_dimensions_20261223.png`、`更新日: 2026-12-23` が存在することを確認した。
+- 実ファイル確認: 旧文言 `骨壺12個程度を想定` は `index.html` に残っていない。
+- HTML構文確認: `index.html`・`color.html`・`engraving.html` を stdlib `html.parser` で検査し、開始/終了タグ不整合・未閉鎖タグなし。
+- リンク/画像確認: 3ページの静的 `.html` リンクと `<img src>` のローカル参照に欠損なし。
+- 画像確認: `images/grave_latest_consideration_20261223.jpg` と `images/grave_reference_dimensions_20261223.png` がローカルに存在する。
+- 差分確認: `git diff --check` は exit 0。監査開始時の working tree は clean。
+- Git 確認: `main...origin/main`、HEAD と origin/main が `00f7f9ace46eca93210473678de1fa6cbb542de6` で一致。直近コミットは `00f7f9a 検証台帳と公開運用メタデータを更新` と `4b35837 最新の墓所検討内容を公開`。
+- GitHub Pages build 確認: latest build は commit `00f7f9ace46eca93210473678de1fa6cbb542de6`、status `built`、error `null`。
+- 公開HTML確認: `https://yamamoto-ryuzo.github.io/yamamoto-family-grave/` が HTTP 200。`2026-12-23`・2画像ファイル名・`骨壺いくつくらい入るか確認`・`間口4,000` がすべて存在。
+- 公開画像確認: 最新検討画像は HTTP 200・`image/jpeg`・JPEG signature、参考寸法図は HTTP 200・`image/png`・PNG signature。
+- 検証残渣確認: `.verify-tmp/` は存在しない。
+- 静的サイトのためビルド/単体テスト工程は存在しない。検証は HTML 構文・リンク/画像参照・Git 差分・GitHub Pages build・公開URL取得で代替した。
+
+### todo 状態
+
+- 本セッションで todo_write の pending/in_progress は0件。
+
+### 停止判定
+
+未完了・未検証・途中停止の作業は確認できなかった。本監査記録をコミット/pushした後は停止可能。
 
 ## 完了した課題
