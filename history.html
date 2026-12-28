@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>検討履歴・過去のイメージ | 山本家 先祖墓</title>
+<style>
+  :root {
+    --ink: #2b2b2b;
+    --stone: #6e6e6e;
+    --accent: #8b0000;
+    --bg: #f5f3ef;
+    --card: #ffffff;
+    --line: #ddd6cc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "MS Mincho", serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.8;
+    padding: 2rem 1rem;
+  }
+  .container { max-width: 1000px; margin: 0 auto; }
+  header {
+    text-align: center;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  header h1 { font-size: 1.8rem; letter-spacing: 0.18em; }
+  header p { color: var(--stone); margin-top: 0.5rem; font-size: 0.9rem; }
+  .page-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+  }
+  .page-nav a {
+    display: inline-block;
+    padding: 0.35rem 1.2rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--stone);
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+  }
+  .page-nav a[aria-current="page"] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #f5f3ef;
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 1.5rem 2rem;
+    margin-bottom: 1.5rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+    border-left: 4px solid var(--accent);
+    padding-left: 0.75rem;
+    margin-bottom: 0.8rem;
+    letter-spacing: 0.08em;
+  }
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+  figure {
+    border: 1px solid var(--line);
+    background: #faf8f4;
+    padding: 0.75rem;
+  }
+  figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #eae6df;
+    cursor: zoom-in;
+  }
+  figcaption { padding-top: 0.65rem; font-size: 0.9rem; }
+  figcaption strong { display: block; color: var(--accent); margin-bottom: 0.25rem; }
+  .note { color: var(--stone); font-size: 0.85rem; margin-top: 0.8rem; }
+  .image-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.88);
+  }
+  .image-modal.active { display: flex; }
+  .image-modal-content {
+    position: relative;
+    display: flex;
+    max-width: 98vw;
+    max-height: 96vh;
+    flex-direction: column;
+    align-items: center;
+  }
+  .image-modal-content img {
+    width: auto;
+    height: auto;
+    max-width: 96vw;
+    max-height: 86vh;
+    object-fit: contain;
+    background: #fff;
+  }
+  .image-modal-caption {
+    max-width: 90vw;
+    margin-top: 0.5rem;
+    color: #fff;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+  .image-modal-close {
+    position: absolute;
+    top: -2.5rem;
+    right: 0;
+    border: 0;
+    padding: 0.25rem 0.6rem;
+    background: transparent;
+    color: #fff;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  footer {
+    text-align: center;
+    color: var(--stone);
+    font-size: 0.8rem;
+    margin-top: 2rem;
+  }
+  @media (max-width: 720px) {
+    body { padding: 1rem 0.6rem; }
+    header h1 { font-size: 1.35rem; }
+    section { padding: 1rem 0.9rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>検討履歴・過去のイメージ</h1>
+    <p>山本家 先祖墓 &mdash; 資料更新日: 2026-12-28</p>
+  </header>
+
+  <nav class="page-nav">
+    <a href="index.html">確定情報</a>
+    <a href="color.html">石の色選び</a>
+    <a href="history.html" aria-current="page">検討履歴</a>
+  </nav>
+
+  <section>
+    <h2>履歴の見方</h2>
+    <p>ここでは、各時点の画像・寸法資料と、その時点での検討内容を記録します。現在の決定事項は<a href="index.html">確定情報</a>を参照してください。過去案に含まれる物置台の有無や寸法は、現行仕様を示すものではありません。</p>
+  </section>
+
+  <section>
+    <h2>2026年12月28日 — 協議結果</h2>
+    <div class="timeline">
+      <figure>
+        <img src="images/grave_confirmed_20261228.jpg" alt="12月28日の協議結果を反映した墓所イメージ">
+        <figcaption>
+          <strong>2026-12-28 協議結果のイメージ</strong>
+          物置台を復活。カロート中央部に開口を設け、幅1.2m・奥行0.9mを当面の寸法として骨壺12個以上を納める案。先祖墓のため、奥行は必要に応じて拡大する。カロート上に花立2基・水盤1基・香炉1基（水盤・香炉は一体でもよい）を配置。霊標は霊柱ではなく幅1.2m程度を想定する（その後、家族で相談）。海外産石材を可とする一方、国産石材は参考価格として見積もる。
+        </figcaption>
+      </figure>
+    </div>
+    <p class="note">この時点で確定した仕様の一覧は、INDEXの「確定情報」に集約しています。</p>
+  </section>
+
+  <section>
+    <h2>2026年12月23日 — 直近の検討案</h2>
+    <div class="timeline">
+      <figure>
+        <img src="images/grave_latest_consideration_20261223.jpg" alt="12月23日時点の墓所検討イメージ">
+        <figcaption>
+          <strong>2026-12-23 検討イメージ</strong>
+          姉の墓を山本家の墓と横並びにする案。この案では物置台を削除していたが、12/28の協議で復活した。
+        </figcaption>
+      </figure>
+      <figure>
+        <img src="images/grave_reference_dimensions_20261223.png" alt="12月23日時点の参考寸法図">
+        <figcaption>
+          <strong>2026-12-23 参考寸法図</strong>
+          当時のレイアウト検討資料。記載寸法は現行の確定寸法ではない。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>2026年12月22日 — 以前の検討案</h2>
+    <div class="timeline">
+      <figure>
+        <img src="images/grave_latest_consideration_20261222.jpg" alt="12月22日時点の墓所検討イメージ">
+        <figcaption>
+          <strong>2026-12-22 検討イメージ</strong>
+          12/23案より前の比較用イメージ。過去の検討資料として掲載。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>2026年12月20日 — 初期レイアウト案</h2>
+    <div class="timeline">
+      <figure>
+        <img src="images/grave_latest_consideration_20261220.jpg" alt="12月20日時点の墓所検討イメージ">
+        <figcaption>
+          <strong>2026-12-20 検討イメージ</strong>
+          初期のレイアウト検討資料。
+        </figcaption>
+      </figure>
+      <figure>
+        <img src="Gemini_Generated_Image_l4nd95l4nd95l4nd.jpg" alt="初期の半洋型墓石イメージ">
+        <figcaption>
+          <strong>初期イメージ（生成画像）</strong>
+          墓石形式や雰囲気の参考として作成した画像。現行の確定仕様を示すものではない。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <footer>山本家 先祖墓 — 検討履歴</footer>
+</div>
+<div class="image-modal" id="imageModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="画像の拡大表示">
+  <div class="image-modal-content">
+    <button type="button" class="image-modal-close" id="modalClose" aria-label="閉じる">&times;</button>
+    <img id="modalImage" src="" alt="">
+    <p class="image-modal-caption" id="modalCaption"></p>
+  </div>
+</div>
+<script>
+  (function() {
+    const modal = document.getElementById('imageModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalCaption = document.getElementById('modalCaption');
+    const closeButton = document.getElementById('modalClose');
+    let lastFocusedImage = null;
+
+    function openImage(image) {
+      const caption = image.closest('figure')?.querySelector('figcaption')?.textContent?.trim();
+      lastFocusedImage = image;
+      modalImage.src = image.currentSrc || image.src;
+      modalImage.alt = image.alt || '';
+      modalCaption.textContent = caption || image.alt || '';
+      modal.classList.add('active');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      closeButton.focus();
+    }
+
+    function closeImage() {
+      modal.classList.remove('active');
+      modal.setAttribute('aria-hidden', 'true');
+      modalImage.removeAttribute('src');
+      document.body.style.overflow = '';
+      lastFocusedImage?.focus();
+    }
+
+    document.querySelectorAll('.timeline figure img').forEach(function(image) {
+      image.tabIndex = 0;
+      image.setAttribute('role', 'button');
+      image.setAttribute('aria-label', (image.alt || '画像') + 'を原寸表示');
+      image.addEventListener('click', function() { openImage(image); });
+      image.addEventListener('keydown', function(event) {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openImage(image);
+        }
+      });
+    });
+
+    closeButton.addEventListener('click', closeImage);
+    modal.addEventListener('click', function(event) {
+      if (event.target === modal) closeImage();
+    });
+    document.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape' && modal.classList.contains('active')) closeImage();
+    });
+  })();
+</script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>山本家 先祖墓 構想メモ</title>
+<title>山本家 先祖墓 確定情報</title>
 <style>
   :root {
     --ink: #2b2b2b;
@@ -36,6 +36,7 @@
   .page-nav {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 0.5rem;
     margin-bottom: 2rem;
   }
@@ -107,12 +108,67 @@
   }
   .layout-grid .label { display: block; color: var(--stone); font-size: 0.75rem; margin-bottom: 0.3rem; }
 
+  .plan-diagrams {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  .plan-panel {
+    margin: 0;
+    padding: 0.75rem;
+  }
+  .plan-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #faf8f4;
+    border: 1px solid var(--line);
+  }
+  .plan-svg text {
+    font-family: inherit;
+  }
+  .plan-caption {
+    font-size: 0.82rem;
+    line-height: 1.6;
+  }
+  .reference-links {
+    font-size: 0.85rem;
+    color: var(--stone);
+    margin-top: 0.75rem;
+  }
+
   .note {
     font-size: 0.85rem;
     color: var(--stone);
     border-top: 1px dashed var(--line);
     margin-top: 1rem;
     padding-top: 0.75rem;
+  }
+  .engraving-sheet {
+    background: #faf8f4;
+    border: 1px solid var(--line);
+    padding: 1.5rem 2rem;
+    margin-top: 1rem;
+  }
+  .engraving-title {
+    text-align: center;
+    font-size: 1.1rem;
+    letter-spacing: 0.15em;
+    margin-bottom: 1rem;
+  }
+  .engraving-sheet p { margin: 0; }
+  .engraving-sheet .indent-1 { padding-left: 1.5em; }
+  .engraving-sheet .indent-2 { padding-left: 3em; }
+  .engraving-sheet .section-label { margin-top: 0.5rem; }
+  .kamon-sheet-img {
+    width: 220px;
+    max-width: 75%;
+    margin: 0.5rem 0 0.5rem 3em;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    display: block;
+    background: #fff;
   }
   .shu {
     color: #d7003a;
@@ -272,6 +328,10 @@
     }
 
     .layout-grid { grid-template-columns: 1fr; }
+    .engraving-sheet { padding: 1rem 0.75rem; }
+    .engraving-sheet .indent-1 { padding-left: 1em; }
+    .engraving-sheet .indent-2 { padding-left: 2em; }
+    .kamon-sheet-img { margin-left: 2em; }
   }
 </style>
 </head>
@@ -279,71 +339,87 @@
 <div class="container">
 
   <header>
-    <h1>山本家 先祖墓 構想メモ</h1>
-    <p>構想まとめ &mdash; 更新日: 2026-12-23</p>
+    <h1>山本家 先祖墓</h1>
+    <p>確定情報 &mdash; 更新日: 2026-12-28</p>
   </header>
 
   <nav class="page-nav">
-    <a href="index.html" aria-current="page">構想メモ</a>
+    <a href="index.html" aria-current="page">確定情報</a>
     <a href="color.html">石の色選び</a>
-    <a href="engraving.html">文字彫確認事項</a>
+    <a href="history.html">検討履歴</a>
   </nav>
 
   <figure>
-    <img src="images/grave_latest_consideration_20261223.jpg" alt="山本家の墓 最新検討中イメージ（2026-12-23追加）">
-    <figcaption>
-      <strong>最新検討中イメージ（2026-12-23追加）</strong><br>
-      <span class="shu">修正点：水子地蔵を「姉の墓」に修正し、山本家の墓と横並びに配置する</span><br>
-      <span class="shu">修正点：物置台は削除する</span>
-    </figcaption>
-  </figure>
-
-  <figure>
-    <img src="Gemini_Generated_Image_l4nd95l4nd95l4nd.jpg" alt="山本家の墓 初期イメージ（半洋型・Gemini生成画像）">
-    <figcaption>初期イメージ（Gemini生成画像）：<strong>半洋型（スラント・オルガン型）</strong> &mdash; 雰囲気の参考。実際の仕様は下記「確定仕様」に従う</figcaption>
+    <img src="images/grave_confirmed_20261228.jpg" alt="2026年12月28日の協議結果を反映した墓所イメージ">
+    <figcaption><strong>2026-12-28 協議結果のイメージ</strong><br>設備配置の参考。確定した内容は下記の一覧を参照。</figcaption>
   </figure>
 
   <section>
-    <h2>確定仕様</h2>
+    <h2>確定情報</h2>
     <table>
       <tr class="tbl-head">
         <th>項目</th>
-        <th style="background:#efece5; width:auto;">確定仕様</th>
-        <th style="background:#efece5; width:auto;">備考・想定</th>
+        <th style="background:#efece5; width:auto;">決定内容</th>
+        <th style="background:#efece5; width:auto;">時点</th>
       </tr>
       <tr>
-        <th>用途</th>
-        <td data-label="確定仕様">山本家の先祖墓</td>
-        <td data-label="備考・想定">&mdash;</td>
+        <th>物置台</th>
+        <td data-label="決定内容">設置する（復活）</td>
+        <td data-label="時点">12/28協議</td>
       </tr>
       <tr>
-        <th>塔婆立</th>
-        <td data-label="確定仕様">先祖墓の背面に設置。台座は簡易な石製、塔婆自体は木製</td>
-        <td data-label="備考・想定">&mdash;</td>
+        <th>カロート</th>
+        <td data-label="決定内容">中央部に開口部を設ける</td>
+        <td data-label="時点">12/28協議</td>
       </tr>
       <tr>
-        <th><span class="shu">姉の墓</span></th>
-        <td data-label="確定仕様"><span class="shu">山本家の墓と横並びで設置する</span></td>
-        <td data-label="備考・想定"><span class="shu">水子地蔵を姉の墓に修正。姉の墓用の花立・香炉は新設する想定。</span></td>
+        <th>カロート寸法・納骨数</th>
+        <td data-label="決定内容">幅1.2m・奥行0.9mを当面の寸法とし、骨壺12個以上を納める。奥行は必要に応じて拡大する。</td>
+        <td data-label="時点">12/28協議</td>
       </tr>
       <tr>
-        <th>霊表</th>
-        <td data-label="確定仕様">設置する</td>
-        <td data-label="備考・想定">歴代先祖名を刻む銘板石。先祖墓の右側方に独立して立てる想定。<br><span class="shu">霊表と区画境界の間は、掃除しやすいよう十分な隙間を開けておく。</span></td>
+        <th>霊標</th>
+        <td data-label="決定内容">霊柱ではなく霊標とし、幅は1.2m程度を想定する（その後、家族で相談）</td>
+        <td data-label="時点">12/28協議</td>
+      </tr>
+      <tr>
+        <th>カロート上の設備</th>
+        <td data-label="決定内容">花立2基・水盤1基・香炉1基（水盤・香炉は一体でもよい）をカロートの上に配置する</td>
+        <td data-label="時点">12/28協議</td>
+      </tr>
+      <tr>
+        <th>石材の産地</th>
+        <td data-label="決定内容">海外産でよい。国産石材は参考価格として見積もる</td>
+        <td data-label="時点">12/28協議</td>
+      </tr>
+      <tr>
+        <th>墓所</th>
+        <td data-label="決定内容">山本家の先祖墓と姉の墓を横並びに設置する</td>
+        <td data-label="時点">既決定</td>
+      </tr>
+      <tr>
+        <th>入り口</th>
+        <td data-label="決定内容">段差を設けず、現在の縁石の高さとする</td>
+        <td data-label="時点">12/28協議</td>
+      </tr>
+      <tr>
+        <th>周囲</th>
+        <td data-label="決定内容">一段高い低い壁形式とする</td>
+        <td data-label="時点">12/28協議</td>
       </tr>
       <tr>
         <th>区画</th>
-        <td data-label="確定仕様">横長長方形の2区画</td>
-        <td data-label="備考・想定">&mdash;</td>
+        <td data-label="決定内容">横長長方形の2区画</td>
+        <td data-label="時点">既決定</td>
       </tr>
       <tr>
         <th>石の色</th>
-        <td data-label="確定仕様"><span class="shu">墓石：青みグレー系、床：白系</span></td>
-        <td data-label="備考・想定"><span class="shu">11/10 確定</span></td>
+        <td data-label="決定内容">墓石は青みグレー系、床は白系</td>
+        <td data-label="時点">11/10確定</td>
       </tr>
       <tr>
         <th>家紋</th>
-        <td data-label="確定仕様">
+        <td data-label="決定内容">
           <div style="display:flex; align-items:center; gap:0.9rem;">
             <img src="images/kamon.jpg" alt="家紋：丸に三引両（まるにみつびきりょう）" class="kamon-thumb" title="クリックで拡大">
             <div>
@@ -352,132 +428,59 @@
             </div>
           </div>
         </td>
-        <td data-label="備考・想定">先祖墓に彫刻。添付図案を正式な版型として使用。</td>
+        <td data-label="時点">先祖墓に彫刻</td>
       </tr>
       <tr>
         <th>彫刻文字</th>
-        <td data-label="確定仕様"><span class="shu">家名「山本家」</span>・歴代名・納骨者名</td>
-        <td data-label="備考・想定"><span class="shu">11/28 山本家で確定</span></td>
+        <td data-label="決定内容">家名「山本家」</td>
+        <td data-label="時点">11/28確定</td>
       </tr>
     </table>
   </section>
 
-  <section>
-    <h2>未確定（検討中の想定）</h2>
-    <table>
-      <tr class="tbl-head">
-        <th>項目</th>
-        <th style="background:#efece5; width:auto;">現在の想定</th>
-        <th style="background:#efece5; width:auto;">備考</th>
-      </tr>
-      <tr>
-        <th>先祖墓の墓石</th>
-        <td data-label="現在の想定">モダンなデザインで地震に強い墓石<br><span class="shu">石碑の横幅は800～900㎜程度を想定</span></td>
-        <td data-label="備考">納骨口付き。<br><strong>確定事項：</strong><span class="shu">彫刻文字（家名）は「山本家」</span><br><strong>未確定事項：</strong>彫刻文字及び家紋「丸に三引両」の彫刻位置（正面下部／中央／側面など）。</td>
-      </tr>
-      <tr>
-        <th>納骨室（カロート）</th>
-        <td data-label="現在の想定"><span class="shu">カロートは1200㎜程度、骨壺いくつくらい入るか確認</span></td>
-        <td data-label="備考"><span class="shu">未確定（検討中の想定）。石材店と必要サイズを確認する。</span></td>
-      </tr>
-    </table>
-    <p class="note">※ その他の想定要素（未確定）：香炉・花立・水盤などの付帯設備、御影石タイル張りの基壇、周囲は砂利敷き。いずれもイメージ画像に基づく想定。</p>
-  </section>
-
-  <section>
-    <h2>レイアウト案（横長2区画）</h2>
-    <p>横長長方形2区画の敷地に、先祖墓「山本家」と<span class="shu">姉の墓を横並び</span>で配置する構成。</p>
-    <figure style="margin-top:1rem;">
-      <img src="images/grave_reference_dimensions_20261223.png" alt="山本家墓所 参考寸法図（平面図・正面図・右側面図）">
-      <figcaption><strong class="shu">参考寸法図（2026-12-23追加）</strong><br><span class="shu">間口4,000・奥行3,000・カロート1,200・墓石900（単位:mm）。施工には現地実測が必要。</span></figcaption>
-    </figure>
-    <div class="layout-grid">
-      <div><span class="label">左</span><span class="shu">姉の墓</span><br><span class="shu">山本家の墓と横並び</span><br>姉の墓用花立・香炉（新設想定）</div>
-      <div><span class="label">中央</span>先祖墓「山本家」<br>モダンなデザインで<br>地震に強い墓石<br>家紋「丸に三引両」<br>背面：石製塔婆立<br>香炉・花立</div>
-      <div><span class="label">右</span>霊表<br>（歴代名の銘板）</div>
+  <section id="engraving-confirmed">
+    <h2>文字彫確定情報</h2>
+    <div class="engraving-sheet" aria-label="文字彫確認事項">
+      <h3 class="engraving-title">文字彫確認事項</h3>
+      <p class="section-label">【お墓】</p>
+      <p>１，棹石</p>
+      <p class="indent-1">１）表(正面)</p>
+      <p class="indent-2">① 山本家</p>
+      <p class="indent-2">※② 家紋</p>
+      <img class="kamon-sheet-img" src="images/kamon.jpg" alt="山本家 家紋">
+      <p class="indent-1">２）裏(裏面)</p>
+      <p class="indent-2">① 西暦〇〇〇〇年〇〇月</p>
+      <p class="indent-2">② 山本里子・明広・道明・竜三 建立</p>
+      <p>２、水鉢</p>
+      <p class="indent-1">１）表</p>
+      <p class="indent-2"><s>① 家紋</s></p>
+      <p class="indent-2"><s>※② カラクサ(ありごろし)</s></p>
+      <p>３，花立</p>
+      <p class="indent-1">１) 表</p>
+      <p class="indent-2"><s>※① 家紋</s></p>
+      <p class="indent-2"><s>※② 〇〇家</s></p>
+      <p class="indent-2"><s>※③ 花デザイン 等々</s></p>
+      <p>４、霊標（幅1.2ｍ程度を想定）</p>
+      <p class="indent-1">１) 表・横</p>
+      <p class="indent-2">①梵字　有</p>
+      <p class="indent-2">②標題　山本家霊標</p>
+      <p class="indent-2">③戒名（別途メールの位牌写真の通り）</p>
+      <p class="indent-2">④俗名（別途メールの位牌写真の通り）</p>
+      <p class="indent-2"><s>※⑤住所(出所)</s></p>
+      <p class="indent-2"><s>※⑥続柄(出所)(〇〇〇〇の長男 等々)</s></p>
+      <p class="indent-2">⑦令和〇〇年〇〇月〇〇日歿 令和〇〇年〇〇月〇〇日寂 等々（別途メールの位牌写真の通り）</p>
+      <p class="indent-2">⑧行年〇〇才 享年〇〇才 行年〇〇歳 享年〇〇歳 等々（別途メールの位牌写真の通り）</p>
+      <p class="indent-2"><s>※⑨出自・勲功等</s></p>
     </div>
-    <p class="note">※ <span class="shu">姉の墓は山本家の墓と横並びを基本とし、物置台は削除する。</span>詳細な寸法や姉の墓・霊表の配置バランスは石材店と現地立ち合いにて相談。<br><span class="shu">※ 注意：霊表と区画境界の間は、掃除しやすいよう十分な隙間を確保する。</span></p>
   </section>
 
   <section>
-    <h2>画像イメージと現在の想定の相違点</h2>
-    <ul>
-      <li>初期イメージの中央墓石は<strong>半洋型（スラント・オルガン型）</strong>であり、検討中の「モダンなデザインで地震に強い墓石」の方向性と比較的近い</li>
-      <li>最新検討中イメージでは、初期イメージの水子地蔵に相当する要素を<strong class="shu">姉の墓に修正</strong>、<span class="shu">山本家の墓と横並びに配置する</span></li>
-      <li><span class="shu">物置台は削除する</span></li>
-    </ul>
+    <h2>検討履歴・過去のイメージ</h2>
+    <p>以前の案や寸法資料は、確定情報と区別して別紙にまとめています。</p>
+    <p style="margin-top:0.75rem;"><a href="history.html">検討履歴と過去のイメージを見る</a></p>
   </section>
 
-  <section>
-    <h2>墓石の形式（検討資料）</h2>
-    <p>「モダンなデザインで地震に強い墓石」の候補形式（山本家・家紋「丸に三引両」刻印イメージ）。耐震性は重心の低さが大きく影響する。</p>
-    <div class="stone-grid">
-      <div class="stone-card">
-        <img src="images/grave_western.png" alt="洋型（横型）墓石イメージ">
-        <p class="stone-name">洋型（横型）</p>
-        <p class="stone-rate">耐震性 ◎</p>
-        <p class="stone-desc">平らな横長の竿石。重心が最も低く、構造的に最も安定。</p>
-      </div>
-      <div class="stone-card">
-        <img src="images/grave_semi_western.png" alt="半洋型墓石イメージ">
-        <p class="stone-name">半洋型</p>
-        <p class="stone-rate">耐震性 ○</p>
-        <p class="stone-desc">洋型よりやや起き上がった板状・緩やかな斜面。トップの初期イメージ画像の中央墓石はこの系統。</p>
-      </div>
-      <div class="stone-card">
-        <img src="images/grave_modern_japanese.png" alt="和洋折衷型墓石イメージ">
-        <p class="stone-name">和洋折衷型</p>
-        <p class="stone-rate">耐震性 △〜○</p>
-        <p class="stone-desc">縦型だが竿石が丸み・アール状の現代的デザイン。</p>
-      </div>
-      <div class="stone-card">
-        <img src="images/grave_traditional.png" alt="伝統和型墓石イメージ">
-        <p class="stone-name">伝統和型</p>
-        <p class="stone-rate">耐震性 △</p>
-        <p class="stone-desc">角柱の三段重ね（竿石・上台・下台）。高さがあるため免震施工がほぼ必須。</p>
-      </div>
-      <div class="stone-card">
-        <img src="images/grave_design.png" alt="デザイン型墓石イメージ">
-        <p class="stone-name">デザイン型</p>
-        <p class="stone-rate">耐震性 形状次第</p>
-        <p class="stone-desc">波型・多面体などオーダーメイドの自由形状。</p>
-      </div>
-    </div>
-    <table style="margin-top:1.5rem;">
-      <tr>
-        <th>耐震の仕組み</th>
-        <td style="background:#fff;">形よりも接合方法が重要。免震ボンド／免震ゲルを竿石と上台の間に挟む工法、ステンレス製の免震金具で固定する工法がある。地震保証（倒壊・破損時の補償）付きプランを出す石材店もある。</td>
-      </tr>
-      <tr>
-        <th>無難な組み合わせ</th>
-        <td style="background:#fff;">低めの洋型〜和洋折衷型＋免震施工。画像イメージのような丸みのある縦型にするなら、免震ボンドか金具での施工を石材店に確認する。</td>
-      </tr>
-    </table>
-  </section>
-
-  <section>
-    <h2>石材店との協議事項</h2>
-    <table>
-      <tr class="tbl-head">
-        <th>項目</th>
-        <th style="background:#efece5; width:auto;">内容</th>
-      </tr>
-      <tr>
-        <th>現地立ち合い</th>
-        <td data-label="内容">12/28予定。2区画の実寸法確認、霊表・<span class="shu">姉の墓</span>の配置相談。<span class="shu">物置台は削除。</span></td>
-      </tr>
-      <tr>
-        <th>見積もり</th>
-        <td data-label="内容">先祖墓（モダンなデザインで地震に強い墓石）＋<span class="shu">姉の墓</span>＋霊表＋塔婆立＋花立・香炉の一式。<span class="shu">物置台は削除。</span></td>
-      </tr>
-      <tr>
-        <th>提出資料</th>
-        <td data-label="内容">家紋「丸に三引両」の図案画像（確定・本ページ掲載の図案を石材店へ提示）。</td>
-      </tr>
-    </table>
-  </section>
-
-  <footer>山本家 先祖墓 構想メモ</footer>
+  <footer>山本家 先祖墓 確定情報</footer>
 
 </div>
 
